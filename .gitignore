@@ -1,0 +1,50 @@
+# --- Secrets / runtime env --------------------------------------------------
+.env
+.env.local
+.env.*.local
+
+# --- Python virtualenvs / caches --------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+
+# --- Build / packaging artefacts --------------------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# --- Notebook checkpoints ---------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Generated data + model artefacts ---------------------------------------
+# These are rebuilt deterministically from `ml/generate_data.py` (seed=42)
+# and `ml/train.py`. Don't commit them — Model C alone is ~88 MB.
+ml/models/*.joblib
+ml/models/*.png
+ml/models/metrics.json
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.jsonl
+
+# --- Local logs / OS / editor noise -----------------------------------------
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

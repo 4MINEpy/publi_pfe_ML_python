@@ -1,0 +1,27 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["app", "ml", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N"]
+ignore = ["E501"]  # line length is handled by formatter
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B", "N"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = false  # tighten incrementally
+ignore_missing_imports = true
+files = ["app"]
+plugins = []
+
+[tool.pytest.ini_options]
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.pyright]
+typeCheckingMode = "basic"
+include = ["app"]

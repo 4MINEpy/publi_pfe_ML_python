@@ -1,0 +1,46 @@
+# Document type categories.
+#
+# The Spring Boot team can add / remove / rename categories here without
+# touching any Python code. Both `ml/train.py` and the FastAPI service
+# load this file at runtime.
+#
+# Each entry MUST include:
+#   - name        : machine-readable key (UPPER_SNAKE_CASE). Used as the
+#                   training label and returned by the API.
+#   - label       : human-readable label for admin UI.
+#   - description : one-sentence definition.
+#   - aliases     : optional, accepted alternative spellings (for the
+#                   /feedback endpoint when admins type free-form labels).
+
+version: "1.0.0"
+
+categories:
+  - name: PAST_STUDY
+    label: Past Study
+    description: >
+      Academic papers, case studies, research reports and retrospective
+      analyses describing prior work, methodology and findings.
+    aliases: [paper, research, case_study, study]
+
+  - name: STANDARD
+    label: Standard
+    description: >
+      Formal technical standards published by recognised standardisation
+      bodies (ISO/IEC, IEEE, NIST, IFRS, Basel Committee, PCI SSC, ...).
+    aliases: [iso, ieee, technical_standard]
+
+  - name: NORM
+    label: Regulatory Norm
+    description: >
+      Regulatory norms, legal directives and compliance frameworks issued
+      by competent authorities (ECB, EBA, SEC, FINMA, ACPR, CSSF, EU AI
+      Act, GDPR, DORA, MiCA, ...).
+    aliases: [regulation, directive, law, compliance]
+
+  - name: BEST_PRACTICE
+    label: Best Practice
+    description: >
+      Industry recommendations, playbooks, white papers and "how to do X
+      well" guidance from consultancies, vendors and community
+      frameworks.
+    aliases: [playbook, whitepaper, guideline, recommendation]

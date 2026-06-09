@@ -1,0 +1,28 @@
+# --- Runtime (FastAPI service) ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+pyyaml==6.0.2
+joblib==1.4.2
+numpy==2.2.1
+scikit-learn==1.6.1
+
+# --- Training pipeline (ml/) ---
+pandas==2.2.3
+faker==33.1.0
+jinja2==3.1.5
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# --- Optional: Model C (sentence-transformers) ---
+# Heavy (~500 MB with torch). Install only if you want to retrain Model C.
+# sentence-transformers==3.3.1
+# torch==2.5.1
+
+# --- Dev / test ---
+pytest==8.3.4
+httpx==0.28.1
+ruff==0.8.4
+mypy==1.14.0
+types-PyYAML==6.0.12.20240917
